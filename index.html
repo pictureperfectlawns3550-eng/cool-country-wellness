@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cool Country Wellness | Nutrition &amp; Pilates in Glenlyon, Victoria</title>
+<meta name="description" content="Meet Lily, accredited nutritionist and exercise and sport scientist in Victoria’s Spa Country. Explore gut health, mat Pilates and workshops or book a free 15-minute consultation.">
+<link rel="icon" href="icon.webp">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#421f17;--cream:#fffce5;--pink:#f6b59e;--gold:#fbc74f;--orange:#ff895e;--edge:2px solid var(--ink);--space:clamp(26px,4.4vw,90px)}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.44 Arial,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:4px solid #135888;outline-offset:3px}
+.skip{position:absolute;top:-90px;background:white;padding:12px;z-index:5}.skip:focus{top:5px}
+header,nav,.buttons,.actions,footer{display:flex;align-items:center;gap:12px}
+header{padding:9px 3.6%;border-bottom:var(--edge);justify-content:space-between;position:relative}
+.logo{display:block;width:122px;height:78px;object-fit:contain;filter:grayscale(1) invert(1) contrast(2) invert(.12) sepia(.65) saturate(2) brightness(1.36);mix-blend-mode:multiply}
+nav{gap:clamp(16px,2.3vw,46px);margin-left:8%}
+nav a,.pill,button,.tag,footer a,.label{font:900 16px/1.15 'Arial Black',Arial,sans-serif;letter-spacing:-.035em;text-decoration:none;-webkit-text-stroke:.35px}
+nav a:hover,footer a:hover{text-decoration:underline}
+.pill,button{display:inline-flex;align-items:center;justify-content:center;border:2.5px solid var(--ink);border-radius:50px;padding:13px 22px;color:inherit;background:transparent;text-align:center;cursor:pointer}
+.solid,.pill:hover,button:hover{color:var(--cream);background:var(--ink)}
+.solid:hover{background:var(--cream);color:var(--ink)}
+button{display:none}
+.hero,.split{display:grid;grid-template-columns:1fr 1fr;border-bottom:var(--edge)}
+.left{background:var(--pink);border-right:var(--edge);display:flex;flex-direction:column}
+.intro{padding:var(--space);padding-block:clamp(40px,4vw,86px);margin:auto 0}
+h1,h2,h3,summary,blockquote{font-family:Georgia,'Times New Roman',serif;font-weight:bold;letter-spacing:-.045em;line-height:1.01;margin:0}
+h1{font-size:clamp(54px,5.9vw,125px);line-height:.95}
+p{margin:1em 0}
+.intro p{font-size:clamp(19px,1.55vw,32px);line-height:1.36;letter-spacing:-.018em;max-width:40em}
+.buttons{flex-wrap:wrap;margin-top:30px}
+.buttons .pill{padding:16px 23px}
+.photo{background:var(--gold);display:grid;place-items:center;padding:3.2vw 0 5vw}
+figure{margin:0;position:relative;width:77%;aspect-ratio: .84;background:var(--orange);border:var(--edge);border-radius:50% 50% 0 0 / 31% 31% 0 0;padding:2.2%}
+figure img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;border:var(--edge);border-radius:50% 50% 5% 5% / 31% 31% 4% 4%;position:absolute;inset:2.4% 2.9%;width:94.2%;height:95.2%}
+figcaption{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);width:65%;border:var(--edge);background:var(--orange);padding:2%;border-radius:16px}
+.tag{background:var(--cream);border:var(--edge);border-radius:10px;text-align:center;padding:9px 0;font-size:clamp(14px,1.4vw,30px);letter-spacing:.01em}
+.quick{border-top:var(--edge);background:var(--orange);padding:20px var(--space);font:bold clamp(23px,2.05vw,44px) Georgia;text-decoration:none;letter-spacing:-.04em;display:flex;justify-content:space-between;align-items:center}
+.quick span{background:var(--ink);color:var(--orange);border-radius:50%;width:1.15em;text-align:center;line-height:1.15}
+.quick:hover{background:var(--gold)}
+h2{font-size:clamp(40px,4.3vw,88px)}
+h3,summary{font-size:clamp(25px,2.2vw,45px)}
+#services>h2{text-align:center;padding:50px 20px;border-bottom:var(--edge)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:var(--edge)}
+article{padding:3vw;display:flex;align-items:start;flex-direction:column}
+article+article{border-left:var(--edge)}article:nth-child(2){background:var(--pink)}
+article img{width:100%;aspect-ratio:1.38;object-fit:cover;border-radius:22px;border:var(--edge);margin-bottom:28px}
+article .pill{margin-top:auto}
+.split>div{padding:var(--space)}
+.split>div:first-child{background:var(--gold);border-right:var(--edge)}
+details{border-bottom:var(--edge);padding:20px 0}
+summary{cursor:pointer;line-height:1.15}
+#faq h2{margin-bottom:18px}
+.quote{text-align:center;padding:var(--space);background:var(--pink);border-bottom:var(--edge)}
+blockquote{max-width:24em;margin:0 auto 23px;font-size:clamp(28px,3vw,64px);line-height:1.15}
+#contact{text-align:center;padding:var(--space)}
+#contact .buttons,footer{justify-content:center;flex-wrap:wrap}
+footer{padding:26px 5%;border-top:var(--edge);gap:25px;background:var(--orange);font-size:15px}
+@media(max-width:1000px){nav{margin:0;gap:14px}.pill,nav a{font-size:15px}.pill,.buttons .pill{padding:12px 15px}.intro{padding:30px}.actions{gap:7px}figure{width:87%}}
+@media(max-width:850px){button{display:inline-flex}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--cream);z-index:2;border-block:var(--edge);padding:18px;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:14px;width:100%;text-align:center}.logo{height:56px;width:88px}.actions{margin-left:auto}.actions>a:first-child{display:none}button{padding:11px 16px}header{gap:8px}.hero,.split,.cards{grid-template-columns:1fr}.left,.split>div:first-child,article+article{border-right:0;border-left:0}.left,.split>div:first-child{border-bottom:var(--edge)}.intro,article,.split>div,#contact,.quote{padding:38px 7%}h1{font-size:clamp(45px,11vw,78px)}.photo{padding:34px 0 60px}figure{width:min(81%,460px)}.quick{padding:17px 7%}article+article{border-top:var(--edge)}.buttons{gap:8px}.tag{font-size:16px}#services>h2{padding:32px 0}.intro p{font-size:18px}}
+@media(max-width:380px){.buttons .pill{width:100%}.tag{font-size:13px}button,.actions .pill{padding:10px 12px}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a href="#top"><img class="logo" src="logo.avif" alt="Cool Country Wellness home"></a>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">Meet Lily</a><a href="#reviews">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+<div class="actions"><a class="pill" href="https://coolcountrywellness.com.au/my-bookings/">My bookings</a><a class="pill solid" href="https://coolcountrywellness.com.au/book-appointment/">Book now</a></div>
+<button aria-controls="nav" aria-expanded="false">Menu</button>
+</header>
+<main id="main">
+<section class="hero">
+<div class="left">
+<div class="intro">
+<h1>Cool Country<br>Wellness</h1>
+<p>Hi, I’m Lily, an accredited nutritionist and exercise and sport scientist in Victoria’s Spa Country.</p>
+<p>I believe you should have the final say in how you care for your body. Together, we’ll explore how food and movement affect the way you feel.</p>
+<p>Whether you’re managing a health condition, looking for more energy or finding a routine that sticks, we’ll start with what matters to you.</p>
+<div class="buttons"><a class="pill solid" href="https://coolcountrywellness.com.au/book-appointment/">Book a free 15-min consult</a><a class="pill" href="#services">Explore services</a></div>
+</div>
+<a class="quick" href="#about">Meet Lily <span aria-hidden="true">↓</span></a>
+</div>
+<div class="photo"><figure><img src="lily.avif" fetchpriority="high" alt="Lily of Cool Country Wellness"><figcaption><div class="tag">GLENLYON, VIC</div></figcaption></figure></div>
+</section>
+<section id="services"><h2>Work with me</h2>
+<div class="cards">
+<article><img src="food.webp" alt=""><h3>Nutrition &amp; gut health</h3><p>Tell me about a typical day, from your first cup of tea to dinner. We’ll look for patterns in your digestion and energy, then choose a practical change to try.</p><a class="pill" href="https://coolcountrywellness.com.au/gut-healing/">Explore gut health ↗</a></article>
+<article><img src="pilates.webp" alt=""><h3>Mat Pilates</h3><p>Learn how to use your breath and control each movement on the mat. We’ll work on strength and balance at a pace that suits you.</p><a class="pill" href="https://coolcountrywellness.com.au/pilates/">Explore Pilates ↗</a></article>
+<article><img src="events.webp" alt=""><h3>Workshops &amp; events</h3><p>Join me and others in the community to explore nutrition and movement. Bring your questions and take home ideas you can use in your own routine.</p><a class="pill" href="https://coolcountrywellness.com.au/workshops-events/">View events ↗</a></article>
+</div></section>
+<section class="split">
+<div id="about"><h2>Meet Lily</h2><p>How do you feel in your body? That’s where I like to start.</p><p>For me, holistic nutrition means making room for the whole picture, including the foods you love, the time you have to cook and the ways you enjoy moving.</p><p>I hold a Master of Human Nutrition and a Bachelor of Exercise and Sport Science. I’m also an accredited mat Pilates teacher.</p><a class="pill" href="#contact">Get in touch</a></div>
+<div id="faq"><h2>Common questions</h2>
+<details><summary>How do I get started?</summary><p><a href="https://coolcountrywellness.com.au/book-appointment/">Book a free 15-minute consultation</a>. We’ll talk through your goals, answer your questions and decide whether working together feels right.</p></details>
+<details><summary>What should I bring?</summary><p>It helps to think about a typical day and what you’d like to feel different. You’re welcome to write down questions before we talk.</p></details>
+<details><summary>Where are you based?</summary><p>I’m based in Glenlyon, Victoria. <a href="tel:+61448764552">Call me</a> to check the location for a session or event.</p></details>
+<details><summary>How do I check my booking?</summary><p>Visit <a href="https://coolcountrywellness.com.au/my-bookings/">My bookings</a> to review your appointment, or contact me directly.</p></details>
+</div></section>
+<section class="quote" id="reviews" aria-label="Client testimonial"><blockquote>“She took the time to get to know me and was very easy to talk to.”</blockquote><div class="label">Jessica · Nutrition client</div></section>
+<section id="contact"><h2>Let’s talk</h2><p>Start with a free 15-minute chat or contact me directly.</p>
+<div class="buttons"><a class="pill solid" href="https://coolcountrywellness.com.au/book-appointment/">Book a free consult</a><a class="pill" href="tel:+61448764552">0448 764 552</a><a class="pill" href="mailto:lilymietta@gmail.com">lilymietta@gmail.com</a></div></section>
+</main>
+<footer>© 2026 Cool Country Wellness<a href="https://www.instagram.com/coolcountry_wellness/">Instagram ↗</a><a href="https://coolcountrywellness.com.au/my-bookings/">My bookings</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const toggle=document.querySelector('button'),nav=document.querySelector('nav');
+function menu(open){
+ nav.classList.toggle('open',open);
+ toggle.setAttribute('aria-expanded',String(open));
+ toggle.textContent=open?'Close':'Menu';
+ if(open)nav.querySelector('a').focus();
+}
+toggle.onclick=()=>menu(!nav.classList.contains('open'));
+nav.onclick=()=>menu(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);toggle.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
+</script>
+</body></html>
