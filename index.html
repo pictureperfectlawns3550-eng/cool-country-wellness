@@ -61,13 +61,47 @@ footer{padding:26px 5%;border-top:var(--edge);gap:25px;background:var(--orange);
 @media(max-width:1000px){nav{margin:0;gap:14px}.pill,nav a{font-size:15px}.pill,.buttons .pill{padding:12px 15px}.intro{padding:30px}.actions{gap:7px}figure{width:87%}}
 @media(max-width:850px){button{display:inline-flex}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--cream);z-index:2;border-block:var(--edge);padding:18px;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:14px;width:100%;text-align:center}.logo{height:56px;width:88px}.actions{margin-left:auto}.actions>a:first-child{display:none}button{padding:11px 16px}header{gap:8px}.hero,.split,.cards{grid-template-columns:1fr}.left,.split>div:first-child,article+article{border-right:0;border-left:0}.left,.split>div:first-child{border-bottom:var(--edge)}.intro,article,.split>div,#contact,.quote{padding:38px 7%}h1{font-size:clamp(45px,11vw,78px)}.photo{padding:34px 0 60px}figure{width:min(81%,460px)}.quick{padding:17px 7%}article+article{border-top:var(--edge)}.buttons{gap:8px}.tag{font-size:16px}#services>h2{padding:32px 0}.intro p{font-size:18px}}
 @media(max-width:380px){.buttons .pill{width:100%}.tag{font-size:13px}button,.actions .pill{padding:10px 12px}}
+nav .mobile-bookings{display:none}
+@media(max-width:850px){
+ html{-webkit-text-size-adjust:100%}
+ header{padding:7px 4%;gap:6px}
+ nav.open{max-height:calc(100dvh - 72px);overflow:auto;padding:6px 0}
+ nav .mobile-bookings{display:block}
+ .pill,button,nav a{min-height:46px}
+ .hero,.split,.cards{grid-template-columns:minmax(0,1fr)}
+ .hero{background:var(--pink)}
+ .left,.intro{display:contents}
+ h1,.intro p,.intro .buttons{margin:0 6%}
+ h1{padding-top:30px;font-size:clamp(40px,12.7vw,74px)}
+ .intro p{margin-top:16px;line-height:1.45}
+ .intro .buttons{margin-block:22px 28px}
+ .photo{border-block:var(--edge);padding:26px 0 48px}
+ figure{width:min(74%,380px);aspect-ratio:.96}
+ .intro p:not(:first-of-type){order:1}
+ .intro p:nth-of-type(2){margin-top:26px}
+ .quick{order:2;margin-top:26px;padding:18px 6%}
+ .split>div,article,#contact,.quote{padding:32px 6%}
+ summary{line-height:1.22}
+ footer{gap:12px 22px;text-align:center;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+ footer a{padding-block:14px}
+ .buttons .pill{overflow-wrap:anywhere}
+}
+@media(max-width:540px){
+ .buttons{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+ .buttons .pill{width:100%;padding:14px 12px;font-size:16px}
+ .logo{width:clamp(70px,22vw,88px)}
+ .actions .pill,button{padding:10px clamp(10px,3.5vw,16px)}
+ h2{font-size:clamp(33px,9vw,44px)}
+ figcaption{width:74%}
+ .tag{font-size:clamp(13px,3.8vw,17px)}
+}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <a href="#top"><img class="logo" src="logo.avif" alt="Cool Country Wellness home"></a>
-<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">Meet Lily</a><a href="#reviews">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">Meet Lily</a><a href="#reviews">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a class="mobile-bookings" href="https://coolcountrywellness.com.au/my-bookings/">My bookings</a></nav>
 <div class="actions"><a class="pill" href="https://coolcountrywellness.com.au/my-bookings/">My bookings</a><a class="pill solid" href="https://coolcountrywellness.com.au/book-appointment/">Book now</a></div>
 <button aria-controls="nav" aria-expanded="false">Menu</button>
 </header>
@@ -114,6 +148,10 @@ function menu(open){
 }
 toggle.onclick=()=>menu(!nav.classList.contains('open'));
 nav.onclick=()=>menu(false);
+matchMedia('(max-width:850px)').addEventListener('change',()=>menu(false));
+document.querySelector('header').addEventListener('focusout',e=>{
+ if(e.relatedTarget&&!e.currentTarget.contains(e.relatedTarget))menu(false);
+});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);toggle.focus()}});
 document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
 </script>
