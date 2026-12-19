@@ -1,7 +1,5 @@
 # Cool Country Wellness
 
-Static landing page for Lily’s nutrition and Pilates services in Glenlyon, Victoria.
+Serve the static site and serverless function together on Vercel. The three free consultation links open consult.html. The general appointment and booking management links remain separate.
 
-Open `index.html` in a browser or serve the repository root with a static web host. Keep all six image files alongside the HTML. Styles and scripts are included in the page. No build or installation is required.
-
-Appointment and booking management links use the existing Cool Country Wellness website.
+Connect a private Sydney Blob store via BLOB_READ_WRITE_TOKEN. Open ccw-consult-requests in Vercel Storage and view the consults folder for new requests. Each JSON file is one enquiry. Follow up manually to confirm a time. No notification emails are sent.

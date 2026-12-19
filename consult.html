@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free 15-minute consult | Cool Country Wellness</title>
+<style>
+:root{--ink:#421f17;--cream:#fffce5;--pink:#f6b59e;--gold:#fbc74f;--orange:#ff895e;--edge:2px solid var(--ink);--space:clamp(26px,4.4vw,90px)}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.44 Arial,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+
+*{box-sizing:border-box}
+body{background:var(--pink)}
+header{background:var(--cream);border-bottom:var(--edge);padding:9px 4%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:block;width:122px;height:78px;object-fit:contain;filter:grayscale(1) invert(1) contrast(2) invert(.12) sepia(.65) saturate(2) brightness(1.36);mix-blend-mode:multiply}
+main{width:min(860px,90%);margin:auto;padding:clamp(22px,4vw,52px) 0}
+ol{display:flex;justify-content:space-between;list-style:none;margin:0 0 38px;padding:0;position:relative}
+ol:before{content:'';position:absolute;top:21px;left:8%;right:8%;border-top:var(--edge);z-index:-1}
+li{text-align:center;width:16%;font-size:15px;font-weight:bold}
+li span{display:grid;place-items:center;width:44px;height:44px;border:var(--edge);border-radius:50%;background:var(--pink);margin:0 auto 7px;font-size:19px}
+.done span{background:var(--gold)}
+[aria-current] span{background:var(--ink);color:var(--cream);box-shadow:0 0 0 5px var(--pink)}
+h1{font:bold clamp(38px,6vw,68px)/1.05 Georgia,serif;letter-spacing:-.045em;text-align:center;margin:12px 0}
+h1:focus{outline:none}
+.eyebrow{text-align:center;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+p{text-align:center;margin:0 auto 28px;max-width:560px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label,legend,header a{font-weight:bold;font-size:16px}
+input,select,.choice{background:var(--cream);color:var(--ink);border:var(--edge);border-radius:14px;padding:14px 16px;font:normal 18px/1.3 Arial;width:100%;margin-top:6px}
+input[type=radio],input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--ink);margin:0}
+.choice,.consent{display:flex;align-items:center;gap:12px;cursor:pointer}
+.choice{min-height:76px;font-weight:bold}
+.choice:has(:checked){background:var(--gold)}
+fieldset{border:none;padding:0;margin:0 0 20px;min-width:0}
+.actions{display:flex;align-items:center;justify-content:space-between;margin-top:32px;gap:10px}
+button{border:var(--edge);border-radius:50px;padding:15px 26px;color:var(--ink);background:transparent;font:bold 17px Arial;cursor:pointer}
+button[type=submit]{background:var(--ink);color:var(--cream)}
+button:hover,button[type=submit]:hover{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:3px solid #135888;outline-offset:3px}
+dl{margin:0 0 18px}
+dl div{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-top:1px solid}
+dd{margin:0;overflow-wrap:anywhere}
+dt{font-weight:bold}
+dl button{padding:10px 16px;font-size:15px}
+small{display:block;margin:15px 0}
+[role=alert]:not(:empty){margin-top:20px;font-weight:bold}
+@media(max-width:600px){
+.logo{height:56px;width:88px}
+.grid{grid-template-columns:1fr;gap:10px}
+.names{grid-template-columns:1fr 1fr}
+li{font-size:12px;width:20%}
+li span{width:34px;height:34px;font-size:16px}
+ol{margin-bottom:24px}
+ol:before{top:16px}
+.eyebrow{font-size:11px}
+input,select{font-size:16px;padding:12px 9px;min-width:0}
+label{min-width:0;font-size:15px}
+button{padding:13px 16px;font-size:16px}
+.choice{min-height:54px}
+p{font-size:16px;margin-bottom:20px}
+}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><a href="./"><img class="logo" src="logo.avif" alt="Cool Country Wellness home"></a><a href="./">← Back to home</a></header>
+<main>
+<ol aria-label="Consultation request progress"><li aria-current="step"><span>1</span>Your info</li><li><span>2</span>Goals</li><li><span>3</span>Support</li><li><span>4</span>Contact</li><li><span>5</span>Review</li></ol>
+<div class="eyebrow">Nutrition &amp; Gut Health</div>
+<form method="post" action="/api/consult" novalidate>
+<section>
+<h1 tabindex="-1">Let’s get to know you</h1>
+<p>Request a free 15-minute chat with Lily about nutrition and gut health.</p>
+<div class="grid names">
+<label>First name<input name="first" autocomplete="given-name" required maxlength="60" pattern=".*\S.*"></label>
+<label>Last name<input name="last" autocomplete="family-name" required maxlength="60" pattern=".*\S.*"></label>
+</div>
+<br>
+<label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="200" pattern=".+@.+\..+"></label>
+<br><br>
+<label>Phone number (optional for email contact)<input name="phone" type="tel" autocomplete="tel" placeholder="0400 000 000" maxlength="24" pattern="(?:\+?61[ ]?0?|0)[23478](?:[ ]?[0-9]){8}" title="Enter an Australian number, e.g. 0400 000 000"></label>
+<br><br>
+<label>How did you hear about us? (optional)<select name="source"><option value="">Select an option</option><option>Google</option><option>Instagram</option><option>Friend or family</option><option>Health professional</option><option>Other</option></select></label>
+</section>
+<section hidden>
+<h1 tabindex="-1">What brings you here?</h1>
+<p>Choose a starting point. You can save personal health details for your conversation with Lily.</p>
+<fieldset><legend>What would you like to focus on first?</legend><div class="grid"><label class="choice"><input type="radio" name="goal" required value="Gut health & digestion">Gut health & digestion</label>
+<label class="choice"><input type="radio" name="goal" required value="Energy throughout the day">Energy throughout the day</label>
+<label class="choice"><input type="radio" name="goal" required value="Everyday nutrition">Everyday nutrition</label>
+<label class="choice"><input type="radio" name="goal" required value="I’d like to talk it through">I’d like to talk it through</label></div></fieldset>
+</section>
+<section hidden>
+<h1 tabindex="-1">What would help most?</h1>
+<p>Think about where a little guidance could make your week easier.</p>
+<fieldset><legend>Choose one area of support</legend><div class="grid"><label class="choice"><input type="radio" name="support" required value="Meal planning">Meal planning</label>
+<label class="choice"><input type="radio" name="support" required value="Making sense of food choices">Making sense of food choices</label>
+<label class="choice"><input type="radio" name="support" required value="Building a routine">Building a routine</label>
+<label class="choice"><input type="radio" name="support" required value="I’m open to suggestions">I’m open to suggestions</label></div></fieldset>
+</section>
+<section hidden>
+<h1 tabindex="-1">Let’s find a time</h1>
+<p>Lily will get in touch to arrange your free 15-minute consult.</p>
+<fieldset><legend>How should Lily contact you?</legend><div class="grid"><label class="choice"><input type="radio" name="contact" required value="Email">Email</label>
+<label class="choice"><input type="radio" name="contact" required value="Phone">Phone</label></div></fieldset>
+<fieldset><legend>When suits you best? (Melbourne time)</legend><div class="grid"><label class="choice"><input type="radio" name="time" required value="Morning">Morning</label>
+<label class="choice"><input type="radio" name="time" required value="Afternoon">Afternoon</label>
+<label class="choice"><input type="radio" name="time" required value="Either works">Either works</label></div></fieldset>
+</section>
+<section hidden>
+<h1 tabindex="-1">Check your details</h1>
+<p>You’re requesting a chat. Lily will confirm the time with you.</p>
+<dl></dl>
+<small>Cool Country Wellness will store these answers privately with Vercel in Sydney to arrange and prepare for your consult. To change or remove your details, email <a href="mailto:lilymietta@gmail.com">Lily</a>.</small>
+<label class="consent"><input type="checkbox" required name="consent">I agree to my answers being stored and to Lily contacting me about this request.</label>
+</section>
+<div role="alert"></div>
+<div class="actions"><button type="button" hidden>← Back</button><span>Step 1 of 5</span><button type="submit">Continue →</button></div>
+<noscript>Please enable JavaScript or call Lily on 0448 764 552.</noscript>
+</form>
+<section hidden id="thanks">
+<h1 tabindex="-1">Thanks for reaching out</h1>
+<p>Your request is in. Lily will contact you to organise your free 15-minute chat.</p>
+<p><a href="./">Return to Cool Country Wellness</a></p>
+</section>
+</main>
+<script>
+const form=document.querySelector('form')
+const panels=[...form.querySelectorAll('section')]
+const steps=document.querySelectorAll('li')
+const [back,count,next]=form.querySelector('.actions').children
+const error=form.querySelector('[role=alert]')
+const data=()=>Object.fromEntries(new FormData(form))
+let step=0, busy=false
+function review(){
+  const d=data()
+  const list=form.querySelector('dl')
+  list.replaceChildren()
+  const answers=[
+    ['Your info',[d.first+' '+d.last,d.email,d.phone,d.source].filter(Boolean).join(' · ')],
+    ['Focus',d.goal],['Support',d.support],['Contact',d.contact+' · '+d.time]
+  ]
+  answers.forEach(([label,value],i)=>{
+    const row=document.createElement('div')
+    row.innerHTML='<div><dt></dt><dd></dd></div><button type="button">Edit</button>'
+    row.querySelector('dt').textContent=label
+    row.querySelector('dd').textContent=value
+    const edit=row.querySelector('button')
+    edit.setAttribute('aria-label','Edit '+label)
+    edit.onclick=()=>show(i)
+    list.append(row)
+  })
+}
+function show(i){
+  if(busy)return
+  step=i
+  error.textContent=''
+  panels.forEach((panel,j)=>panel.hidden=i!==j)
+  steps.forEach((li,j)=>{
+    li.classList.toggle('done',j<i)
+    if(j===i)li.setAttribute('aria-current','step')
+    else li.removeAttribute('aria-current')
+  })
+  back.hidden=!i
+  count.textContent='Step '+(i+1)+' of 5'
+  next.textContent=i===4?'Send request':'Continue →'
+  if(i===4)review()
+  panels[i].querySelector('h1').focus({preventScroll:true})
+  window.scrollTo(0,0)
+}
+back.onclick=()=>show(step-1)
+form.oninput=e=>{if(e.target.name!=='consent')form.elements.consent.checked=false}
+form.onsubmit=async e=>{
+  e.preventDefault()
+  if(busy)return
+  for(const el of panels[step].querySelectorAll('input,select'))if(!el.reportValidity())return
+  const d=data()
+  if(step===3 && d.contact==='Phone' && !d.phone){
+    show(0)
+    error.textContent='Add a phone number so Lily can call you.'
+    form.elements.phone.focus()
+    return
+  }
+  if(step<4)return show(step+1)
+  busy=true
+  next.textContent='Sending…'
+  for(const el of form.querySelectorAll('button,input'))el.disabled=true
+  try{
+    const r=await fetch('/api/consult',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),signal:AbortSignal.timeout(20000)})
+    if(!r.ok||!(await r.json()).saved)throw Error()
+    form.reset()
+    form.hidden=true
+    form.querySelector('dl').replaceChildren()
+    document.querySelector('ol').hidden=true
+    const done=document.querySelector('#thanks')
+    done.hidden=false
+    done.querySelector('h1').focus()
+  }catch{
+    error.innerHTML='We couldn’t confirm your request. Please try again or call Lily on <a href="tel:+61448764552">0448 764 552</a>.'
+    for(const el of form.querySelectorAll('button,input'))el.disabled=false
+    busy=false
+    next.textContent='Send request'
+  }
+}
+</script>
+</body>
+</html>
